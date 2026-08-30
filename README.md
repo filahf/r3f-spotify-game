@@ -1,4 +1,5 @@
 
+
 <p align="center">
     <img src="screenshots/logo.gif" alt="Logo"  height="180">
   <h3 align="center">next-audio-game</h3>
@@ -23,7 +24,7 @@ A Spotify Premium subscription is required to play the game.
 
 1. Clone the project
 2. Create a `.env.local` file in the root of the project. Instructions can be found in [.env.example](.env.example)
-3. Install dependencies by running `yarn`
+3. Install dependencies by running `yarn` (the project uses Yarn 3.1.1)
 4. Start the game by running `yarn dev`
 
 ## Screenshot
